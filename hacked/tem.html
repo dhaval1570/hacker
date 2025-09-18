@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mental Wellness Portal</title>
+  <link rel="stylesheet" href="tem.css"/>
+</head>
+<body>
+  <header>
+    <h1>Mental Wellness Portal</h1>
+    <p>Empowering students with stigma-free mental health support</p>
+  </header>
+
+  <section class="intro">
+    <h2>Why This Matters</h2>
+    <p>College students face rising mental health challenges—anxiety, depression, burnout, and isolation. This platform offers structured, scalable, and stigma-free support.</p>
+  </section>
+
+  <section class="assessment">
+    <h2>Self-Assessment</h2>
+    <form id="assessmentForm">
+      <label>How often do you feel overwhelmed?</label>
+      <select name="stress">
+        <option value="0">Never</option>
+        <option value="1">Sometimes</option>
+        <option value="2">Often</option>
+        <option value="3">Always</option>
+      </select>
+
+      <label>How well do you sleep?</label>
+      <select name="sleep">
+        <option value="3">Very well</option>
+        <option value="2">Okay</option>
+        <option value="1">Poorly</option>
+        <option value="0">Not at all</option>
+      </select>
+
+      <button type="submit">Check My Wellness</button>
+    </form>
+    <div id="result"></div>
+  </section>
+
+  <section class="resources">
+    <h2>Helpful Resources</h2>
+    <ul>
+      <li><a href="#">Mindfulness Exercises</a></li>
+      <li><a href="#">Sleep Hygiene Tips</a></li>
+      <li><a href="#">Stress Management Guide</a></li>
+      <li><a href="#">Talk to a Peer Mentor</a></li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Reach Out for Help</h2>
+    <form>
+      <input type="text" placeholder="Your Name (optional)" />
+      <input type="email" placeholder="Your Email (optional)" />
+      <textarea placeholder="Your Message (anonymous allowed)" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Mental Wellness Initiative | Built for Students</p>
+  </footer>
+
+  <script src="tem.js"></script>
+</body>
+</html>
